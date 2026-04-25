@@ -34,4 +34,5 @@ python week4_inference/inference.py
 ```
 
 ## Author
-Josy Mol J — Machine Learning Intern, Zaalima Development Pvt. Ltd.
+Umme Aiman Lalkot— Machine Learning Intern, Zaalima Development Pvt. Ltd.
+Linkdin Link:www.linkedin.com/in/aimanlalkot
